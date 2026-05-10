@@ -1,0 +1,357 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-06-20 04:01+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: portal_app/templates/Crear cuenta.html:8
+msgid "create_account_title"
+msgstr "Create account"
+
+#: portal_app/templates/Crear cuenta.html:15
+msgid "create_account_user_label"
+msgstr "Username"
+
+#: portal_app/templates/Crear cuenta.html:18
+msgid "create_account_user_placeholder"
+msgstr "Enter username"
+
+#: portal_app/templates/Crear cuenta.html:21
+msgid "create_account_email_label"
+msgstr "Email"
+
+#: portal_app/templates/Crear cuenta.html:24
+msgid "create_account_email_placeholder"
+msgstr "Enter email"
+
+#: portal_app/templates/Crear cuenta.html:27
+msgid "create_account_password_label"
+msgstr "Password"
+
+#: portal_app/templates/Crear cuenta.html:30
+msgid "create_account_password_placeholder"
+msgstr "Enter password"
+
+#: portal_app/templates/Crear cuenta.html:33
+msgid "create_account_confirm_password_label"
+msgstr "Confirm password"
+
+#: portal_app/templates/Crear cuenta.html:36
+msgid "create_account_confirm_password_placeholder"
+msgstr "Confirm your password"
+
+#: portal_app/templates/Crear cuenta.html:39
+msgid "create_account_button_label"
+msgstr "Sign up"
+
+#: portal_app/templates/Crear cuenta.html:48
+msgid "create_account_alredy_account_label"
+msgstr "Already have an account?"
+
+#: portal_app/templates/Crear cuenta.html:48
+msgid "create_account_button_login"
+msgstr "Log in"
+
+#: portal_app/templates/Index.html:7
+msgid "index_title"
+msgstr "Computer and Notebook Repair & Maintenance"
+
+#: portal_app/templates/Index.html:10
+msgid "index_subtitle"
+msgstr "Professional and reliable hardware troubleshooting services."
+
+#: portal_app/templates/Index.html:16
+msgid "index_services_title"
+msgstr "Our services"
+
+#: portal_app/templates/Index.html:21
+msgid "index_card_1_title"
+msgstr "Hardware repair"
+
+#: portal_app/templates/Index.html:22
+msgid "index_card_1_text"
+msgstr ""
+"We offer hardware repair for computers and notebooks, including component "
+"replacement and troubleshooting."
+
+#: portal_app/templates/Index.html:34
+msgid "index_card_2_title"
+msgstr "Preventive Maintenance"
+
+#: portal_app/templates/Index.html:36
+msgid "index_card_2_text"
+msgstr ""
+"We perform preventive maintenance to ensure optimal performance of your "
+"equipment, including internal cleaning, software updates and more."
+
+#: portal_app/templates/Index.html:48
+msgid "index_card_3_title"
+msgstr "Remote Assistance"
+
+#: portal_app/templates/Index.html:49
+msgid "index_card_3_text"
+msgstr ""
+"We provide remote assistance for fast and convenient troubleshooting and "
+"technical support."
+
+#: portal_app/templates/Index.html:62
+msgid "index_promo"
+msgstr ""
+"If you want to contact us to schedule one of our services you must log in, "
+"if you don't have a PortalSystem account, what are you waiting for to create "
+"one!"
+
+#: portal_app/templates/base.html:43
+msgid "home"
+msgstr "Home"
+
+#: portal_app/templates/base.html:48
+msgid "additional information"
+msgstr "Additional information"
+
+#: portal_app/templates/base.html:51
+msgid "completed works"
+msgstr "Completed works"
+
+#: portal_app/templates/base.html:52
+msgid "our location"
+msgstr "Our location"
+
+#: portal_app/templates/base.html:56
+msgid "About us"
+msgstr "About us"
+
+#: portal_app/templates/base.html:61
+msgid "contact"
+msgstr "Contact"
+
+#: portal_app/templates/base.html:70
+msgid "welcome_user"
+msgstr "Welcome"
+
+#: portal_app/templates/base.html:74
+msgid "settings"
+msgstr "Settings"
+
+#: portal_app/templates/base.html:79
+msgid "log out"
+msgstr "Log out"
+
+#: portal_app/templates/base.html:84
+msgid "sign up"
+msgstr "Sign up"
+
+#: portal_app/templates/base.html:88
+msgid "log in"
+msgstr "Log in"
+
+#: portal_app/templates/base.html:108
+msgid "footer_header"
+msgstr "Contact us"
+
+#: portal_app/templates/base.html:111
+msgid "footer_title"
+msgstr "Contact information"
+
+#: portal_app/templates/base.html:112
+msgid "footer_address"
+msgstr "Address"
+
+#: portal_app/templates/base.html:113
+msgid "footer_phone"
+msgstr "Phone"
+
+#: portal_app/templates/base.html:114
+msgid "footer_email"
+msgstr "Email"
+
+#: portal_app/templates/Iniciar Sesion.html:8
+msgid "login_title"
+msgstr "Log in"
+
+#: portal_app/templates/Iniciar Sesion.html:13
+msgid "login_email_label"
+msgstr "Email"
+
+#: portal_app/templates/Iniciar Sesion.html:16
+msgid "login_email_placeholder"
+msgstr "Enter email"
+
+#: portal_app/templates/Iniciar Sesion.html:19
+msgid "login_password_label"
+msgstr "Password"
+
+#: portal_app/templates/Iniciar Sesion.html:22
+msgid "login_password_placeholder"
+msgstr "Enter password"
+
+#: portal_app/templates/Iniciar Sesion.html:25
+msgid "login_login_button"
+msgstr "Log in"
+
+#: portal_app/templates/Iniciar Sesion.html:31
+msgid "login_not_account_label"
+msgstr "You do not have an account?"
+
+#: portal_app/templates/Iniciar Sesion.html:31
+msgid "login_signup_button"
+msgstr "Sign up"
+
+#: portal_app/templates/Quienes somos.html:8
+msgid "about_title"
+msgstr "About us"
+
+#: portal_app/templates/Quienes somos.html:16
+msgid "about_history_title"
+msgstr "Company history"
+
+#: portal_app/templates/Quienes somos.html:18
+msgid "about_history_text_1"
+msgstr "PortalSystem was founded in the year 1969 by Zachary, with a vision to provide reliable, high quality hardware repair services to meet the always growing needs of the market. From it’s humble beginnings as a small computer repair store, PortalSystem has experienced significant growth over the years."
+
+#: portal_app/templates/Quienes somos.html:26
+msgid "about_history_text_2"
+msgstr "Thanks to our unwavering dedication to excellence and our focus on customer satisfaction, we have built a solid reputation in the hardware repair industry. Our commitment with quality and exceptional service has allowed us to expand our operations and become a market leader in the repair services sector."
+
+#: portal_app/templates/Quienes somos.html:40
+msgid "about_vision_title"
+msgstr "Vission"
+
+#: portal_app/templates/Quienes somos.html:42
+msgid "about_vision_text"
+msgstr "Our vision is to become the leading provider of hardware repair services nation-wide, recognized for our quality, reliability and customer service. We seek to be the preferred choice of people and businesses when it comes to reliable and efficient solutions for their hardware repair needs."
+
+#: portal_app/templates/Quienes somos.html:56
+msgid "about_mission_title"
+msgstr "Mission"
+
+#: portal_app/templates/Quienes somos.html:58
+msgid "about_mission_text_1"
+msgstr "Here at PortalSystem, our mission is to offer high quality hardware repair services, providing reliable and efficient solutions to our customer’s needs. We are committed to using the most recent equipment, advanced techniques and a team of highly trained experts to ensure customer satisfaction with every interaction."
+
+#: portal_app/templates/Quienes somos.html:68
+msgid "about_mission_text_2"
+msgstr "Also, we strive to establish long-lasting relationships with our customers, based on trust, transparency and quality of service. Our goal is to exceed our customers' expectations and provide them with peace of mind knowing that their electronic devices are in expert hands."
+
+#: portal_app/templates/Donde Estamos.html:7
+msgid "location_title"
+msgstr "Located in"
+
+#: portal_app/templates/Donde Estamos.html:24
+msgid "location_attention_title"
+msgstr "Opening hours"
+
+#: portal_app/templates/Donde Estamos.html:25
+msgid "location_attention_desc"
+msgstr "We work from monday to friday, from 9:00 am to 6:00 pm"
+
+#: portal_app/templates/Donde Estamos.html:30
+msgid "location_transport_title"
+msgstr "Accessibility and transport"
+
+#: portal_app/templates/Donde Estamos.html:32
+msgid "location_transport_desc"
+msgstr "We are located close to the metro station Las mercedes and several bus stops. We also have free parking for our guests."
+
+
+#: portal_app/templates/Trabajos realizados.html:54
+msgid "works_card1_title"
+msgstr "We have an optimal work team"
+
+#: portal_app/templates/Trabajos realizados.html:55
+msgid "works_card1_desc_1"
+msgstr "At PortalSystem, we have a team of highly trained and certified hardware repair technicians. Our team consists of passionate and dedicated professionals who possess extensive industry experience and a deep understanding of the latest technologies."
+
+#: portal_app/templates/Trabajos realizados.html:56
+msgid "works_card1_desc_2"
+msgstr "Each of our technicians possess specialized skills in different areas, allowing us to offer a wide range of repair services, from computers and laptops to mobile devices and other electronic devices. Our team keeps up to date with the latest trends and advances in the field of hardware repair to provide reliable and efficient solutions."
+
+#: portal_app/templates/Trabajos realizados.html:74
+msgid "works_card2_title"
+msgstr "Commitment to customer satisfaction"
+
+#: portal_app/templates/Trabajos realizados.html:75
+msgid "works_card2_desc_1"
+msgstr "At PortalSystem, customer satisfaction is our top priority. We strive to provide excellent customer service in every interaction to ensure that every repair meets the highest quality standards. We value the trust placed on us by costumers and are committed to exceeding their expectations in terms of quality, response time and personalized attention."
+
+#: portal_app/templates/Trabajos realizados.html:76
+msgid "works_card2_desc_2"
+msgstr "We believe that open communication, transparency and attention to detail are critical to achieving customer satisfaction. We pride ourselves on offering customized solutions, expert technical advice and competitive pricing. We work closely with our customers to understand their needs and provide them with the best possible experience."
+
+#: portal_app/templates/Formulario de contacto.html:9
+msgid "contact_form_title"
+msgstr "Contact form"
+
+#: portal_app/templates/Formulario de contacto.html:13
+msgid "contact_form_name_label"
+msgstr "Name"
+
+#: portal_app/templates/Formulario de contacto.html:14
+msgid "contact_form_name_placeholder"
+msgstr "Enter name"
+
+#: portal_app/templates/Formulario de contacto.html:18
+msgid "contact_form_email_label"
+msgstr "Email"
+
+#: portal_app/templates/Formulario de contacto.html:20
+msgid "contact_form_email_placeholder"
+msgstr "Enter email"
+
+#: portal_app/templates/Formulario de contacto.html:25
+msgid "contact_form_message_label"
+msgstr "Message"
+
+#: portal_app/templates/Formulario de contacto.html:26
+msgid "contact_form_message_placeholder"
+msgstr "Tell us what services you are looking for"
+
+#: portal_app/templates/Formulario de contacto.html:30
+msgid "contact_form_send_message"
+msgstr "Send message"
+
+#: portal_app/templates/Usuario.html:7
+msgid "user_title"
+msgstr "User profile"
+
+#: portal_app/templates/Usuario.html:17
+msgid "user_username_label"
+msgstr "Username"
+
+#: portal_app/templates/Usuario.html:20
+msgid "user_button_change"
+msgstr "Change"
+
+#: portal_app/templates/Usuario.html:25
+msgid "user_email_label"
+msgstr "Email"
+
+#: portal_app/templates/Usuario.html:31
+msgid "user_password_label"
+msgstr "Password"
+
+#: portal_app/templates/base.html:70
+msgid "language_label"
+msgstr "Language"
+
+#: portal_app/templates/base.html:75
+msgid "language_esp_label"
+msgstr "Spanish"
+
+#: portal_app/templates/base.html:79
+msgid "language_en_label"
+msgstr "English"

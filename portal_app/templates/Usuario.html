@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% load i18n %} 
+{% load static %}
+{% block content %}
+        
+    <div class="profile-section">
+        <h2>{% trans "user_title" %}</h2>
+        
+        <form method="POST" action="{% url 'set-photo' %}" enctype="multipart/form-data">
+          {% csrf_token %}
+          <!-- Foto de perfil -->
+          <div class="profile-picture">
+            {% if request.user.image %}
+              <img src="{{ request.user.image.url }}" alt="Foto de perfil" id="profile-picture-img" title="Foto de perfil">
+            {% else %}
+              <img src="https://objetivoligar.com/wp-content/uploads/2017/03/blank-profile-picture-973460_1280.jpg" alt="Foto de perfil por defecto" id="profile-picture-img" title="Foto de perfil por defecto">
+            {% endif %}
+            
+            <input type="file" accept="image/*" name="txtProfileImg">
+          </div>
+
+          <button type="submit" id="change-username-btn">{% trans "user_button_change" %}</button>
+
+        </form>
+        
+        <form method="POST" action="{% url 'set-username' %}">
+          {% csrf_token %}
+          <!-- Cambiar nombre de usuario -->
+          <div class="username-change">
+            <label for="name">{% trans "user_username_label" %}</label>
+            <input type="text" pattern="[a-zA-Z0-9]+" maxlength="15" id="name" value="{{ user.username }}" name="txtUsername">
+            <br>
+          </div>
+
+          <button type="submit" id="change-username-btn">{% trans "user_button_change" %}</button>
+
+          {% if message %}
+          <div class="alert alert-danger" role="alert">
+              {{ message }}
+          </div>
+          {% endif %}
+          
+        </form>
+
+        <!-- Mostrar correo -->
+        <div class="email-display">
+          <label for="email">{% trans "user_email_label" %}</label>
+          <input type="email" id="email" pattern="[a-zA-Z0-9@.]+" maxlength="50" value="{{ user.email }}" disabled>
+        </div>
+        
+        <!-- Mostrar contraseña oculta -->
+        <div class="password-display">
+          <label for="password">{% trans "user_password " %}</label>
+          <input type="password " pattern="[a-zA-Z0-9]+" maxlength="15" id="password" value="********" disabled>
+        </div>
+    </div>
+{% endblock %}

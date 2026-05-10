@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "portal-system"
+version = "1.0.0"
+description = "A localized portal service for internal business management."
+authors = ["Zachary"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+django = "*"
+pillow = "*"
+django-admin-interface = "*"
+django-crispy-forms = "*"
+djangorestframework = "*"
+requests = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
